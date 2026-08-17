@@ -87,7 +87,7 @@
 		"react": "^19.2.6",
 		"ws": "^8.19.0",
 		"youtube-ext": "^1.1.25",
-		"youtubei.js": "^17.0.1"
+		"youtubei.js": "^18.0.0"
 	},
 	"devDependencies": {
 		"@eslint/js": "^10.0.1",
